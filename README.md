@@ -127,17 +127,6 @@ I'm continuously expanding my technical knowledge through hands-on development, 
   </tr>
 </table>
 
-<!------------------------------------------------------------------------ Bigger Graph ------------------------------------------------------------------------>
-
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; margin: 0; padding: 0;">
-  <tr>
-    <td align="center" style="padding: 0; margin: 0; line-height: 0;">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Qadees-Asghar&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Graph&color=AE81FF&line=9B6BFF&point=C9A8FF&area_color=2A1A4A" width="100%" style="display: block; margin: 0; padding: 0;" />
-    </td>
-  </tr>
-</table>
-
-
 <!------------------------------------------------------------------------Connect with me ------------------------------------------------------------------------>
 
 <div align="center">
