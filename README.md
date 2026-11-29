@@ -59,11 +59,9 @@
 
 
 
-## Professional Summary:
-Software Engineering student at **UET Lahore**, specializing in **machine learning**, **deep learning**, and **large language models**, with growing experience across **big data** workflows and scalable software design.
-Experienced in building and training models end-to-end, from data preprocessing to deployment, with hands-on exposure to **neural network architectures** and **model fine-tuning**.
-Proficient across **programming languages** (Python · C++ · C# · JavaScript · SQL), **web fundamentals** (HTML · CSS), **ML/DL frameworks** (PyTorch · TensorFlow · NumPy · Pandas), and **development tools** (Git · GitHub · VS Code · Jupyter · Linux · Hugging Face),
-backed by a strong foundation in software design principles, data structures, and a growing interest in building intelligent, real-world AI systems.
+## About Me
+
+I’m a software engineering student at **UET Lahore**. I write desktop applications in **C#** and use **SQL Server** to organize and query data. I enjoy figuring out how things work, whether that means tracing an algorithm step by step or following a packet across a network.
 
 ## Education:
 <div align="center">
