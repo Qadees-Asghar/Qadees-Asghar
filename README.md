@@ -61,7 +61,13 @@
 
 ## About Me
 
-I’m a software engineering student at **UET Lahore**. I write desktop applications in **C#** and use **SQL Server** to organize and query data. I enjoy figuring out how things work, whether that means tracing an algorithm step by step or following a packet across a network.
+I'm a Software Engineering student at **UET Lahore** with an interest in building reliable, secure, and scalable software.
+
+I work with **C#, SQL Server, JavaScript, TypeScript, and modern web technologies**. My knowledge extends to desktop application development, REST APIs, relational databases, authentication, real-time communication, system architecture, version control, and software testing.
+
+I enjoy understanding how software works beneath the surface from designing database structures and tracing algorithms to exploring network communication, securing applications, and integrating complex systems.
+
+I'm continuously expanding my technical knowledge through hands-on development, experimentation, and solving real-world engineering problems.
 
 ## Education:
 <div align="center">
