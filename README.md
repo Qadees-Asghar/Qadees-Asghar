@@ -86,54 +86,6 @@ backed by a strong foundation in software design principles, data structures, an
 
 
 
-<!------------------------------------------------------------------------ Technical Stack ------------------------------------------------------------------------>
-<div align="center">
-<img width="311" alt="image" src="https://github.com/user-attachments/assets/18afbfb7-ee38-46aa-8c3c-2af6119a9484" />
-</div>
-
-
-### Programming Languages:
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><img width="60" height="60" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" /><br><b>Python</b></td>
-      <td align="center"><img width="60" height="60" alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" /><br><b>C++</b></td>
-      <td align="center"><img width="60" height="60" alt="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" /><br><b>C#</b></td>
-      <td align="center"><img width="60" height="60" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" /><br><b>JavaScript</b></td>
-      <td align="center"><img width="60" height="60" alt="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /><br><b>SQL</b></td>
-      <td align="center"><img width="60" height="60" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" /><br><b>HTML</b></td>
-      <td align="center"><img width="60" height="60" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" /><br><b>CSS</b></td>
-    </tr>
-  </table>
-</div>
-
-### Machine Learning & Data Science:
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><img width="60" height="60" alt="PyTorch" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" /><br><b>PyTorch</b></td>
-      <td align="center"><img width="60" height="60" alt="TensorFlow" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" /><br><b>TensorFlow</b></td>
-      <td align="center"><img width="60" height="60" alt="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" /><br><b>NumPy</b></td>
-      <td align="center"><img width="60" height="60" alt="Pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" /><br><b>Pandas</b></td>
-      <td align="center"><img width="60" height="60" alt="Jupyter" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" /><br><b>Jupyter</b></td>
-    </tr>
-  </table>
-</div>
-
-### Development Tools:
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><img width="60" height="60" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /><br><b>Git</b></td>
-      <td align="center"><img width="60" height="60" alt="GitHub" src="https://cdn.simpleicons.org/github/ffffff" /><br><b>GitHub</b></td>
-      <td align="center"><img width="60" height="60" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /><br><b>VS Code</b></td>
-      <td align="center"><img width="60" height="60" alt="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" /><br><b>Linux</b></td>
-    </tr>
-  </table>
-</div>
-
-
-
 <!------------------------------------------------------------------------Research Interests ------------------------------------------------------------------------>
 
 <div align="center">
@@ -163,7 +115,7 @@ backed by a strong foundation in software design principles, data structures, an
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Qadees-Asghar&theme=radical" style="width: 100%; display: block;" />
     </td>
     <td style="padding: 0; margin: 0; width: 33.33%;">
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Qadees-Asghar&cache_seconds=7200&theme=dark&hide_border=true&bg_color=0D1117&text_color=FFFFFF&title_color=AE81FF&icon_color=AE81FF&ring_color=AE81FF" alt="Qadees-Asghar's GitHub Stats" style="width: 100%; height: auto; display: block;" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Qadees-Asghar&amp;theme=dark&amp;show_icons=true" alt="Qadees-Asghar's GitHub Stats" style="width: 100%; height: auto; display: block;" />
     </td>
     <td style="padding: 0; margin: 0; width: 33.33%;">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=Qadees-Asghar&theme=dark&hide_border=true&background=0D1117&ring=AE81FF&fire=AE81FF&currStreakLabel=AE81FF&sideLabels=FFFFFF&sideNums=AE81FF&dates=FFFFFF" alt="Qadees-Asghar's Streak Stats" style="width: 100%; height: auto; display: block;" />
@@ -180,21 +132,6 @@ backed by a strong foundation in software design principles, data structures, an
     </td>
   </tr>
 </table>
-
-
-<!-- Enhanced Trophies Section with Animation -->
-<p align="center">
-  <div style="width: 1000px; overflow: hidden; margin: 0 auto;">
-    <img src="https://github-trophies.vercel.app/?username=Qadees-Asghar&theme=radical&no-frame=true&no-bg=true&margin-w=0&column=8&row=1" 
-         style="width: 1000px; margin-left: 0; transition: transform 0.3s ease;" 
-         onmouseover="this.style.transform='scale(1.02)'"
-         onmouseout="this.style.transform='scale(1)'"
-         alt="Trophies" />
-  </div>
-</p>
-
-
-
 
 
 <!------------------------------------------------------------------------Connect with me ------------------------------------------------------------------------>
