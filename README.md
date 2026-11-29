@@ -156,9 +156,6 @@ I'm continuously expanding my technical knowledge through hands-on development, 
   <a href="https://www.linkedin.com/in/qadees-asghar-734307316" target="_blank">
     <img src="Connect with me Cards/LinkedIn.png" alt="LinkedIn" width="22%">
   </a>
-  <a href="https://github.com/Qadees-Asghar" target="_blank">
-    <img src="Connect with me Cards/GitHub.png" alt="GitHub" width="22%">
-  </a>
 </p>
 
 </br>
